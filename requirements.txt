@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+qdrant-client
+requests
+httpx
+pandas
+beautifulsoup4
+langchain  
+langchain-huggingface
+langchain-qdrant
+langchain-text-splitters
+pyyaml
+tqdm
